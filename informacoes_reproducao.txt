@@ -1,0 +1,9 @@
+Arquivo de entrada: base_sintetica_projeto_integrador.csv
+Semente aleatória: 42
+Versão do Python: 3.12.10
+Versão do pandas: 3.1.2
+Versão do scikit-learn: 1.10.0
+Quantidade de turmas: 20
+Turmas de treinamento: ['T03', 'T04', 'T05', 'T07', 'T08', 'T10', 'T11', 'T12', 'T13', 'T14', 'T15', 'T17', 'T19', 'T20']
+Turmas de validação: ['T01', 'T09', 'T16']
+Turmas de teste: ['T02', 'T06', 'T18']
